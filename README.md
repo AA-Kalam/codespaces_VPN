@@ -10,7 +10,7 @@ The experiment intentionally tested the native VPN path—strongSwan, IKEv2, UDP
 
 This indicates that the tested setup did not provide a verified public UDP ingress path. The capture shows that packets did not reach the Codespace, but does not identify exactly which upstream network component prevented them. A public egress IP alone does not make a workload reachable from the internet.
 
-For the detailed test evidence, phase-by-phase results, and explanation of the network path, see **[report.md](report.md)**.
+For the detailed test evidence, phase-by-phase results, and explanation of the network path, see **[docs/report.md](docs/report.md)**.
 
 ## What this repository is for
 
@@ -39,20 +39,43 @@ The experiment followed these phases:
 10. Capture UDP 500/4500 during an Android connection attempt.
 11. Inspect host firewall rules and assess ingress evidence.
 
-The local daemon/configuration phases succeeded. The Android attempt failed, and the capture saw no incoming IKE packets. See [report.md](report.md) for phase statuses, outputs, caveats, and the practical alternative.
+The local daemon/configuration phases succeeded. The Android attempt failed, and the capture saw no incoming IKE packets. See [docs/report.md](docs/report.md) for phase statuses, outputs, caveats, and the practical alternative.
 
 ## Repository map
 
-- [docs/report.md](docs/report.md) — experiment findings, network explanation, and results for all 11 phases.
-- [docs/Master_Prompt.md](docs/Master_Prompt.md) — original experiment objective and phase checklist.
-- [docs/File_navigation.md](docs/File_navigation.md) — notes about navigating the Codespace workspace.
+The tree below lists the repository files and gives a short description of each. `tmp/` is a directory inside this repository, not the operating system's `/tmp`; it preserves artifacts from the Codespaces experiment.
 
-## Security warning before publishing
+```text
+.
+├── README.md                                      # Project purpose, result, and navigation
+├── docs/
+│   ├── Client_to_Server_Connection.md              # Android strongSwan profile instructions
+│   ├── File_navigation.md                          # Notes and references about workspace navigation
+│   ├── Master_Prompt.md                            # Original objective and 11-phase checklist
+│   └── report.md                                   # Detailed findings and phase-by-phase results
+└── tmp/                                            # Experimental artifacts and environment logs
+    ├── .vpn-client-info.txt.swp                    # Editor swap file for client information; may contain credentials
+    ├── codespaces_logs/
+    │   └── 20261221_192707_17978812277320_VSCode.log # VS Code/Codespaces diagnostic log
+    ├── containerd.log                              # Container runtime log
+    ├── dockerd.log                                 # Docker daemon log
+    ├── gitkraken/
+    │   └── gitlens/
+    │       ├── agents/
+    │       │   └── gitlens-ipc-server-784-40131.json # GitLens agent IPC runtime metadata
+    │       └── gitlens-ipc-server-784-40131.json    # GitLens IPC runtime metadata
+    ├── sshd.log                                    # SSH daemon log
+    ├── storage_version.txt                         # Codespaces storage metadata
+    ├── vpn-ca-cert.cer                             # Exported CA certificate in DER format (public)
+    ├── vpn-ca-cert.pem                             # CA certificate in PEM format (public)
+    ├── vpn-ca-key.pem                              # CA private key (sensitive)
+    ├── vpn-client-info.txt                         # VPN client credentials (sensitive)
+    ├── vpn-server-cert.pem                         # VPN server certificate (public)
+    └── vpn-server-key.pem                          # VPN server private key (sensitive)
+```
 
-**Do not publish this repository as-is.** The current Git-tracked `tmp/` artifacts include generated VPN private keys and a client credential file. Treat those credentials and keys as exposed:
+### About the `tmp/` experiment artifacts
 
-1. Remove the sensitive artifacts from the repository and its Git history before publishing.
-2. Generate a new CA/server identity and a new VPN password; do not reuse the existing ones.
-3. If the repository or artifacts were already pushed somewhere, assume the secrets were disclosed. Deleting files in a later commit does not remove them from Git history.
+These files are retained as part of the study record. Certificates, keys, client instructions, and logs let readers understand what the experiment produced; they are not a complete or reusable deployment package. The private key files and client-info file contain secrets, while logs and editor/runtime metadata can contain environment-specific details.
 
-Do not add private keys, passwords, or other credentials to the repository. Keep generated credentials in appropriately permissioned files outside Git.
+**Keep the artifacts locally and sandboxed if they are useful for study,
