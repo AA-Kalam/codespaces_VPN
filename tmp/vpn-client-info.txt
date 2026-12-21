@@ -1,0 +1,4 @@
+Server: 20.192.21.54
+Username: vpnuser
+Password: cafc2ad2290c04c574d0d79db3d8a9788bb5bfd507d3a012
+CA certificate: /tmp/vpn-ca-cert.cer (created in Phase 7)

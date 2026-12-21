@@ -1,0 +1,9 @@
+{
+  "token": "05ab7c52-9479-41e8-98f7-3ffd0ec22092",
+  "address": "http://127.0.0.1:40131",
+  "port": 40131,
+  "workspacePaths": [
+    "/workspaces/codespaces-blank"
+  ],
+  "createdAt": "2026-12-21T19:27:21.447Z"
+}

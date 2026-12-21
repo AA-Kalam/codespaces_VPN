@@ -1,0 +1,23 @@
+time="2026-12-21T19:25:53.955869583Z" level=info msg="Starting up"
+time="2026-12-21T19:25:54.100068478Z" level=info msg="OTEL tracing is not configured, using no-op tracer provider"
+time="2026-12-21T19:25:54.107311659Z" level=info msg="CDI directory does not exist, skipping" dir=/var/run/cdi
+time="2026-12-21T19:25:54.107338359Z" level=info msg="CDI directory does not exist, skipping" dir=/etc/cdi
+time="2026-12-21T19:25:54.342950965Z" level=info msg="loaded extension" extension=org.mobyproject.namesgenerator.legacy.v1 origin=builtin providers="[org.mobyproject.extension.containernamegenerator.v0 org.mobyproject.extension.servicenamegenerator.v0]"
+time="2026-12-21T19:25:54.344514582Z" level=info msg="loaded extension" extension=org.mobyproject.storage.bbolt.v0 origin=builtin providers="[org.mobyproject.extension.storage.kv.v0]"
+time="2026-12-21T19:25:54.344600732Z" level=info msg="loaded extension" extension=org.mobyproject.daemon.config.v0 origin=builtin providers="[org.mobyproject.extension.daemon.config.v0]"
+time="2026-12-21T19:25:54.344635718Z" level=info msg="loaded extension" extension=org.mobyproject.daemon.monolith.v0 origin=builtin providers="[org.mobyproject.extension.container.state.v0]"
+time="2026-12-21T19:25:54.344646518Z" level=info msg="loaded extension" extension=org.mobyproject.daemon.api.v0 origin=builtin providers="[org.mobyproject.extension.daemon.api.v0]"
+time="2026-12-21T19:25:54.426311282Z" level=info msg="Creating a containerd client" address=/run/containerd/containerd.sock timeout=1m0s
+time="2026-12-21T19:25:54.481780966Z" level=warning msg="failed check for fsverity support" error="enable fsverity failed: operation not supported" path=/var/lib/docker/plugins/storage
+time="2026-12-21T19:25:54.650314679Z" level=info msg="Loading containers: start."
+time="2026-12-21T19:25:54.651427675Z" level=info msg="NRI is disabled"
+time="2026-12-21T19:25:54.651444867Z" level=info msg="Starting daemon with containerd snapshotter integration enabled"
+time="2026-12-21T19:25:54.792509409Z" level=info msg="Restoring containers: start."
+time="2026-12-21T19:25:55.672432263Z" level=info msg="Deleting nftables IPv4 rules" error="running nft: /dev/stdin:1:17-30: Error: Could not process rule: No such file or directory\ndelete table ip docker-bridges\n                ^^^^^^^^^^^^^^\n exit status 1"
+time="2026-12-21T19:25:55.683655377Z" level=info msg="Deleting nftables IPv6 rules" error="running nft: /dev/stdin:1:18-31: Error: Could not process rule: No such file or directory\ndelete table ip6 docker-bridges\n                 ^^^^^^^^^^^^^^\n exit status 1"
+time="2026-12-21T19:25:57.716475643Z" level=info msg="Loading containers: done."
+time="2026-12-21T19:25:58.013503213Z" level=info msg="Docker daemon" commit=d47b4722349508a1cdad9fe684a649feedec33de containerd-snapshotter=true storage-driver=overlayfs version=29.10.2-2
+time="2026-12-21T19:25:58.064908547Z" level=info msg="Initializing buildkit"
+time="2026-12-21T19:26:00.378560418Z" level=info msg="Completed buildkit initialization"
+time="2026-12-21T19:26:00.414014638Z" level=info msg="Daemon has completed initialization"
+time="2026-12-21T19:26:00.414063492Z" level=info msg="API listen on /var/run/docker.sock"

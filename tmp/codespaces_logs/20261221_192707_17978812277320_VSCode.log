@@ -1,0 +1,778 @@
+[2026-12-21 19:27:07.736 Client I] GitHub Codespaces version 1.18.17
+[2026-12-21 19:27:07.736 Client I] isRunningInWeb: "true"
+[2026-12-21 19:27:07.737 Client V] Initializing authentication
+[2026-12-21 19:27:21.334 API I] Successfully signed in
+[2026-12-21 19:27:24.751 Client:extension:c652 I] initializing
+[2026-12-21 19:27:24.751 Client:extension:c652:resolver I] created with protocol "codespaces"
+[2026-12-21 19:27:29.445 RemoteExplorer I] Updating codespace performance info
+[2026-12-21 19:27:33.763 DevContainerJsonSupport I] Initializing devcontainer.json support package
+[2026-12-21 19:27:33.788 DevContainerJsonSupport V] [2026-12-21T19:27:33.787Z] Internal initialization of dev container support package...
+
+[2026-12-21 19:27:46.669 Client I] Connecting to current codespace: congenial-chainsaw-g44jvxv7rg9pc95vv
+[2026-12-21 19:27:46.670 Command:Connect I] Decorator starting: ErrorNotification
+[2026-12-21 19:27:46.670 Command:Connect I] Decorator starting: Telemetry
+[2026-12-21 19:27:46.679 API:retries-left-2 I] making GET request for "https://api.github.com/user/codespaces/congenial-chainsaw-g44jvxv7rg9pc95vv"
+[2026-12-21 19:27:46.678 Client I] Jupyter API registered? false
+[2026-12-21 19:27:48.878 RemoteExplorer I] Updating codespace performance info
+[2026-12-21 19:27:48.879 Client:extension:c652:resolver:resolve:1 I] resolve retry #3
+[2026-12-21 19:27:48.880 Client:extension:c652:resolver:resolve:1 V] Telemetry details - check 1: number of reporters: #1
+[2026-12-21 19:27:48.880 Client:extension:c652:resolver:resolve:1 I] resolving "codespaces+congenial-chainsaw-g44jvxv7rg9pc95vv"
+[2026-12-21 19:27:48.881 Client:extension:c652:resolver:resolve:1 I] codespace: "congenial-chainsaw-g44jvxv7rg9pc95vv", fetching details
+[2026-12-21 19:27:48.883 Client:extension:c652:resolver:resolve:1:fetch-codespace-info I] fetching codespace details for "congenial-chainsaw-g44jvxv7rg9pc95vv"
+[2026-12-21 19:27:48.883 Client:extension:c652:resolver:resolve:1:fetch-codespace-info I] signed in, getting the details
+[2026-12-21 19:27:48.883 Client:extension:c652:resolver:resolve:1:fetch-codespace-info I] fetching codespace "congenial-chainsaw-g44jvxv7rg9pc95vv" (retries left: 2)
+[2026-12-21 19:27:48.884 API:retries-left-2 I] making GET request for "https://api.github.com/user/codespaces/congenial-chainsaw-g44jvxv7rg9pc95vv"
+[2026-12-21 19:27:51.941 RemoteExplorer I] Updating codespace performance info
+[2026-12-21 19:27:54.080 Client:extension:c652:resolver I] successfully fetched codespace details> object #0: {
+  "id": 55680838,
+  "name": "<36:<redacted>>",
+  "environment_id": "d2dc8111-7603-4943-9a86-60b184b57d16",
+  "owner": "<undefined:<redacted>>",
+  "billable_owner": {
+    "login": "AA-Kalam",
+    "id": 157198157,
+    "node_id": "U_kgDOCV6nTQ",
+    "avatar_url": "https://avatars.githubusercontent.com/u/157198157?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/AA-Kalam",
+    "html_url": "https://github.com/AA-Kalam",
+    "followers_url": "https://api.github.com/users/AA-Kalam/followers",
+    "following_url": "https://api.github.com/users/AA-Kalam/following{/other_user}",
+    "gists_url": "https://api.github.com/users/AA-Kalam/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/AA-Kalam/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/AA-Kalam/subscriptions",
+    "organizations_url": "https://api.github.com/users/AA-Kalam/orgs",
+    "repos_url": "https://api.github.com/users/AA-Kalam/repos",
+    "events_url": "https://api.github.com/users/AA-Kalam/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/AA-Kalam/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "repository": {
+    "id": 525552024,
+    "node_id": "R_kgDOH1NJmA",
+    "name": "<16:<redacted>>",
+    "full_name": "github/codespaces-blank",
+    "private": false,
+    "owner": "<undefined:<redacted>>",
+    "html_url": "https://github.com/github/codespaces-blank",
+    "description": null,
+    "fork": false,
+    "url": "https://api.github.com/repos/github/codespaces-blank",
+    "forks_url": "https://api.github.com/repos/github/codespaces-blank/forks",
+    "keys_url": "https://api.github.com/repos/github/codespaces-blank/keys{/key_id}",
+    "collaborators_url": "https://api.github.com/repos/github/codespaces-blank/collaborators{/collaborator}",
+    "teams_url": "https://api.github.com/repos/github/codespaces-blank/teams",
+    "hooks_url": "https://api.github.com/repos/github/codespaces-blank/hooks",
+    "issue_events_url": "https://api.github.com/repos/github/codespaces-blank/issues/events{/number}",
+    "events_url": "https://api.github.com/repos/github/codespaces-blank/events",
+    "assignees_url": "https://api.github.com/repos/github/codespaces-blank/assignees{/user}",
+    "branches_url": "https://api.github.com/repos/github/codespaces-blank/branches{/branch}",
+    "tags_url": "https://api.github.com/repos/github/codespaces-blank/tags",
+    "blobs_url": "https://api.github.com/repos/github/codespaces-blank/git/blobs{/sha}",
+    "git_tags_url": "https://api.github.com/repos/github/codespaces-blank/git/tags{/sha}",
+    "git_refs_url": "https://api.github.com/repos/github/codespaces-blank/git/refs{/sha}",
+    "trees_url": "https://api.github.com/repos/github/codespaces-blank/git/trees{/sha}",
+    "statuses_url": "https://api.github.com/repos/github/codespaces-blank/statuses/{sha}",
+    "languages_url": "https://api.github.com/repos/github/codespaces-blank/languages",
+    "stargazers_url": "https://api.github.com/repos/github/codespaces-blank/stargazers",
+    "contributors_url": "https://api.github.com/repos/github/codespaces-blank/contributors",
+    "subscribers_url": "https://api.github.com/repos/github/codespaces-blank/subscribers",
+    "subscription_url": "https://api.github.com/repos/github/codespaces-blank/subscription",
+    "commits_url": "https://api.github.com/repos/github/codespaces-blank/commits{/sha}",
+    "git_commits_url": "https://api.github.com/repos/github/codespaces-blank/git/commits{/sha}",
+    "comments_url": "https://api.github.com/repos/github/codespaces-blank/comments{/number}",
+    "issue_comment_url": "https://api.github.com/repos/github/codespaces-blank/issues/comments{/number}",
+    "contents_url": "https://api.github.com/repos/github/codespaces-blank/contents/{+path}",
+    "compare_url": "https://api.github.com/repos/github/codespaces-blank/compare/{base}...{head}",
+    "merges_url": "https://api.github.com/repos/github/codespaces-blank/merges",
+    "archive_url": "https://api.github.com/repos/github/codespaces-blank/{archive_format}{/ref}",
+    "downloads_url": "https://api.github.com/repos/github/codespaces-blank/downloads",
+    "issues_url": "https://api.github.com/repos/github/codespaces-blank/issues{/number}",
+    "pulls_url": "https://api.github.com/repos/github/codespaces-blank/pulls{/number}",
+    "milestones_url": "https://api.github.com/repos/github/codespaces-blank/milestones{/number}",
+    "notifications_url": "https://api.github.com/repos/github/codespaces-blank/notifications{?since,all,participating}",
+    "labels_url": "https://api.github.com/repos/github/codespaces-blank/labels{/name}",
+    "releases_url": "https://api.github.com/repos/github/codespaces-blank/releases{/id}",
+    "deployments_url": "https://api.github.com/repos/github/codespaces-blank/deployments"
+  },
+  "machine": {
+    "name": "<14:<redacted>>",
+    "display_name": "2 cores, 8 GB RAM, 32 GB storage",
+    "operating_system": "linux",
+    "storage_in_bytes": 34359738368,
+    "memory_in_bytes": 8589934592,
+    "cpus": 2,
+    "prebuild_availability": null
+  },
+  "prebuild": null,
+  "created_at": "2026-12-21T20:36:00+03:30",
+  "updated_at": "2026-12-21T22:57:51+03:30",
+  "last_used_at": "2026-12-21T22:55:40+03:30",
+  "state": "Available",
+  "url": "https://api.github.com/user/codespaces/congenial-chainsaw-g44jvxv7rg9pc95vv",
+  "git_status": {
+    "ahead": 0,
+    "behind": 0,
+    "has_unpushed_changes": false,
+    "has_uncommitted_changes": false,
+    "ref": "main"
+  },
+  "location": "CentralIndia",
+  "idle_timeout_minutes": 5,
+  "web_url": "https://congenial-chainsaw-g44jvxv7rg9pc95vv.github.dev",
+  "machines_url": "https://api.github.com/user/codespaces/congenial-chainsaw-g44jvxv7rg9pc95vv/machines",
+  "start_url": "https://api.github.com/user/codespaces/congenial-chainsaw-g44jvxv7rg9pc95vv/start",
+  "stop_url": "https://api.github.com/user/codespaces/congenial-chainsaw-g44jvxv7rg9pc95vv/stop",
+  "pulls_url": null,
+  "recent_folders": [
+    "/workspaces/codespaces-blank"
+  ],
+  "runtime_constraints": {
+    "allowed_port_privacy_settings": [
+      "private",
+      "public"
+    ]
+  },
+  "connection": {
+    "sessionPath": "/workspaces/codespaces-blank",
+    "tunnelProperties": {
+      "tunnelId": "sneaky-cat-rbhngx5",
+      "clusterId": "inc1",
+      "domain": "app.github.dev",
+      "connectAccessToken": "<501:<redacted>>",
+      "managePortsAccessToken": "<508:<redacted>>",
+      "serviceUri": "https://global.rel.tunnels.api.visualstudio.com/"
+    }
+  },
+  "container_id": "3a01e6dc7ea93aedd59ac3d636db49d7b4adee0f05b9eea9ae8aac741f1d6f3c",
+  "display_name": "github vpn",
+  "devcontainer_path": null,
+  "pending_operation": false,
+  "feature_flags": {
+    "developer": false,
+    "detailedActivityMonitor": false,
+    "vscodeAccountSwitching": true,
+    "enableSmbDiagnosticContinuousMonitoring": false,
+    "enableSmbDiagnosticOnAnomalyMonitoring": false,
+    "useEarlyWorkbenchWebClient": true,
+    "useCoiWebClient": false,
+    "remapUserNamespace": false,
+    "removeConnectRetriesWebClient": true,
+    "storageV2ExhaustiveValidation": false,
+    "forcePushShutdownTelemetry": true,
+    "useNewJupyterApi": true,
+    "improvedWarmupContainerReuse": true,
+    "storageV2ComprehensiveDiagnosticsCollection": false,
+    "usingCopilotWorkspaceConfig": false,
+    "copilotWorkspace": false,
+    "hostnameSpecificGitCredentialHelper": true,
+    "storageV2ForcedFlushes": false,
+    "storageV2AdvancedFsLogs": false,
+    "storageV2DisableIoUring": false,
+    "storageV2DisableCifsPrefetch": true,
+    "environmentChangesMonitorStopsWatcher": true,
+    "storageV2AggressivePrefetch": false,
+    "storageV2ExtremePrefetch": false,
+    "workspaceTrust": true,
+    "disableAutomaticTasks": true,
+    "tunnelProxySupport": true,
+    "Basis": true,
+    "Skuheapscaling": true,
+    "CacheIde": true,
+    "Developer": false,
+    "Eap": false
+  },
+  "retention_period_minutes": 43200,
+  "retention_expires_at": null,
+  "template": {
+    "name": "<5:<redacted>>",
+    "language": "",
+    "description": "Start with a blank canvas or import any packages you need.",
+    "author": "github",
+    "icon": "file-added",
+    "icon_path": null,
+    "repository": {
+      "id": 525552024,
+      "node_id": "R_kgDOH1NJmA",
+      "name": "<16:<redacted>>",
+      "full_name": "github/codespaces-blank",
+      "private": false,
+      "owner": "<undefined:<redacted>>",
+      "html_url": "https://github.com/github/codespaces-blank",
+      "description": null,
+      "fork": false,
+      "url": "https://api.github.com/repos/github/codespaces-blank",
+      "forks_url": "https://api.github.com/repos/github/codespaces-blank/forks",
+      "keys_url": "https://api.github.com/repos/github/codespaces-blank/keys{/key_id}",
+      "collaborators_url": "https://api.github.com/repos/github/codespaces-blank/collaborators{/collaborator}",
+      "teams_url": "https://api.github.com/repos/github/codespaces-blank/teams",
+      "hooks_url": "https://api.github.com/repos/github/codespaces-blank/hooks",
+      "issue_events_url": "https://api.github.com/repos/github/codespaces-blank/issues/events{/number}",
+      "events_url": "https://api.github.com/repos/github/codespaces-blank/events",
+      "assignees_url": "https://api.github.com/repos/github/codespaces-blank/assignees{/user}",
+      "branches_url": "https://api.github.com/repos/github/codespaces-blank/branches{/branch}",
+      "tags_url": "https://api.github.com/repos/github/codespaces-blank/tags",
+      "blobs_url": "https://api.github.com/repos/github/codespaces-blank/git/blobs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/github/codespaces-blank/git/tags{/sha}",
+      "git_refs_url": "https://api.github.com/repos/github/codespaces-blank/git/refs{/sha}",
+      "trees_url": "https://api.github.com/repos/github/codespaces-blank/git/trees{/sha}",
+      "statuses_url": "https://api.github.com/repos/github/codespaces-blank/statuses/{sha}",
+      "languages_url": "https://api.github.com/repos/github/codespaces-blank/languages",
+      "stargazers_url": "https://api.github.com/repos/github/codespaces-blank/stargazers",
+      "contributors_url": "https://api.github.com/repos/github/codespaces-blank/contributors",
+      "subscribers_url": "https://api.github.com/repos/github/codespaces-blank/subscribers",
+      "subscription_url": "https://api.github.com/repos/github/codespaces-blank/subscription",
+      "commits_url": "https://api.github.com/repos/github/codespaces-blank/commits{/sha}",
+      "git_commits_url": "https://api.github.com/repos/github/codespaces-blank/git/commits{/sha}",
+      "comments_url": "https://api.github.com/repos/github/codespaces-blank/comments{/number}",
+      "issue_comment_url": "https://api.github.com/repos/github/codespaces-blank/issues/comments{/number}",
+      "contents_url": "https://api.github.com/repos/github/codespaces-blank/contents/{+path}",
+      "compare_url": "https://api.github.com/repos/github/codespaces-blank/compare/{base}...{head}",
+      "merges_url": "https://api.github.com/repos/github/codespaces-blank/merges",
+      "archive_url": "https://api.github.com/repos/github/codespaces-blank/{archive_format}{/ref}",
+      "downloads_url": "https://api.github.com/repos/github/codespaces-blank/downloads",
+      "issues_url": "https://api.github.com/repos/github/codespaces-blank/issues{/number}",
+      "pulls_url": "https://api.github.com/repos/github/codespaces-blank/pulls{/number}",
+      "milestones_url": "https://api.github.com/repos/github/codespaces-blank/milestones{/number}",
+      "notifications_url": "https://api.github.com/repos/github/codespaces-blank/notifications{?since,all,participating}",
+      "labels_url": "https://api.github.com/repos/github/codespaces-blank/labels{/name}",
+      "releases_url": "https://api.github.com/repos/github/codespaces-blank/releases{/id}",
+      "deployments_url": "https://api.github.com/repos/github/codespaces-blank/deployments"
+    }
+  },
+  "publish_url": "https://api.github.com/user/codespaces/congenial-chainsaw-g44jvxv7rg9pc95vv/publish"
+}
+[2026-12-21 19:27:54.081 RemoteExplorer I] Updating codespace performance info
+[2026-12-21 19:27:54.081 Client:extension:c652:resolver:resolve:1:check-codespace-state I] codespace congenial-chainsaw-g44jvxv7rg9pc95vv (id: d2dc8111-7603-4943-9a86-60b184b57d16) is in the "Default" state
+[2026-12-21 19:27:54.081 Client:extension:c652:resolver:resolve:1:check-codespace-state I] noop
+[2026-12-21 19:27:54.082 Client:extension:c652:resolver I] Initializing RPC client
+[2026-12-21 19:27:54.082 Client:extension:c652:resolver I] Running in web, using unix socket for communication
+[2026-12-21 19:27:54.083 Client:extension:c652:resolver I] Initializing Node-based codespace host service client
+[2026-12-21 19:27:54.084 Client:extension:c652:resolver I] Initializing Node-based VS Code server host service client
+[2026-12-21 19:27:54.085 Client:extension:c652:resolver I] Initializing Node-based Jupyter server host service client
+[2026-12-21 19:27:54.094 Client:extension:c652:resolver:resolve:1:check-codespace-state I] vscode connection options: > object #0: {
+  "environmentId": "d2dc8111-7603-4943-9a86-60b184b57d16",
+  "vsCodeCommit": "5333c1dd678257d8b3d71cbd683e0923ad2d3d0d",
+  "vsCodeQuality": "stable",
+  "extensions": [
+    "GitHub.codespaces",
+    "GitHub.vscode-pull-request-github",
+    "Github.copilot"
+  ],
+  "telemetry": true
+}
+[2026-12-21 19:27:54.094 RemoteExplorer I] Updating codespace details
+[2026-12-21 19:27:56.734 Client:extension:c652:resolver I] Executed start-remote-server using gRPC
+[2026-12-21 19:27:56.735 Client:extension:c652:resolver:resolve:1 I] vscode server remote port: "34723", local port: "undefined"}
+[2026-12-21 19:27:56.737 Client V] connect duration: 7857 ms
+[2026-12-21 19:27:56.739 Client:extension:c652:resolver:resolve:1 I] Progress: Done
+[2026-12-21 19:27:56.740 Client:extension:c652:resolver I] Subscribed to event stream
+[2026-12-21 19:27:56.740 Client:extension:c652:resolver:resolve:1:background-tasks I] launching background configuration tasks
+[2026-12-21 19:27:56.741 Client:extension:c652:resolver:resolve:1:background-tasks I] Running in web, starting post attach command listener without disposable
+[2026-12-21 19:27:56.741 Client:extension:c652:resolver:resolve:1:background-tasks:post-attach-command-manager I] PostAttachCommandManager: addEnvironmentConfiguredEventCallback()
+[2026-12-21 19:27:56.741 Client:extension:c652:resolver:resolve:1:background-tasks I] no max idle timeout notice
+[2026-12-21 19:27:56.742 Client:extension:c652:resolver:resolve:1:background-tasks V] checking correctness of the codespace session path> object #0: [
+  {
+    "uri": {
+      "$mid": 1,
+      "fsPath": "/workspaces/codespaces-blank",
+      "external": "file:///workspaces/codespaces-blank",
+      "path": "/workspaces/codespaces-blank",
+      "scheme": "file"
+    },
+    "name": "<16:<redacted>>",
+    "index": 0,
+    "locations": [
+      {
+        "uri": {
+          "$mid": 1,
+          "path": "/workspaces/codespaces-blank",
+          "scheme": "file"
+        },
+        "name": "<16:<redacted>>"
+      }
+    ]
+  }
+]
+[2026-12-21 19:27:56.742 Client:extension:c652:resolver:resolve:1:background-tasks I] Running in web, starting dev container change event listener without disposable
+[2026-12-21 19:27:56.742 Client:extension:c652:resolver:resolve:1:background-tasks I] Running in web, starting secrets updated event listener without disposable
+[2026-12-21 19:27:56.743 Client:extension:c652:resolver:resolve:1:background-tasks I] Running in web, starting codespace stopping event listener without disposable
+[2026-12-21 19:27:56.744 Client:extension:c652:resolver:resolve:1:background-tasks I] starting activity monitor, isRunningInWeb: "true"
+[2026-12-21 19:27:56.746 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] isRunningInWeb: true
+[2026-12-21 19:27:56.746 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] starting activity monitor
+[2026-12-21 19:27:56.748 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 19:27:56.754 Client:extension:c652:resolver:resolve:1:background-tasks I] Running in web, starting user notification event listener without disposable
+[2026-12-21 19:27:56.755 Client:extension:c652:resolver:resolve:1 V] Telemetry details - check 2: number of reporters: #1
+[2026-12-21 19:27:56.757 Client:extension:c652:resolver:resolve:1:background-tasks:openDefaultFiles I] Skipping openFiles because it's not the first activation
+[2026-12-21 19:27:56.759 Command:Connect I] Command [Connect to Codespace]: Connect to Codespace Success (10087ms)
+[2026-12-21 19:27:56.759 Command:Connect I] Decorator finishing: Telemetry. Duration: 3ms (1 + 2)
+[2026-12-21 19:27:56.760 Command:Connect I] Decorator finishing: ErrorNotification. Duration: 0ms (0 + 0)
+[2026-12-21 19:27:56.820 Client:extension:c652:resolver:resolve:1:background-tasks I] Executed is-recovery-container using gRPC
+[2026-12-21 19:27:56.821 Client:extension:c652:resolver:resolve:1:background-tasks V] not in recovery container
+[2026-12-21 19:27:56.823 Client:extension:c652:resolver I] Client a36b14c3-0c24-4338-9b09-b6089685a986 subscribed to event stream
+[2026-12-21 19:27:56.823 Client:extension:c652:resolver I] Received event: Subscribed
+[2026-12-21 19:27:56.823 Client:extension:c652:resolver I] Received event: EnvironmentConfigured
+[2026-12-21 19:27:56.824 Client:extension:c652:resolver:resolve:1:background-tasks:post-attach-command-manager I] PostAttachCommandManager: handleEnvironmentConfiguredEvent()
+[2026-12-21 19:27:56.825 Client:extension:c652:resolver:resolve:1:background-tasks I] Executed configure-environment using gRPC
+[2026-12-21 19:27:56.827 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 19:27:56.827 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 19:27:56.828 Client:extension:c652:resolver:resolve:1:background-tasks I] Executed get-container-persisted-folder using gRPC
+[2026-12-21 19:27:56.829 Client:extension:c652:resolver:resolve:1:background-tasks V] container folder path: "/workspaces/.codespaces/.persistedshare"
+[2026-12-21 19:27:56.829 Client:extension:c652:resolver:resolve:1:background-tasks V] shared folder path: "/workspaces/.codespaces/shared/postCreateOutput.json"
+[2026-12-21 19:27:56.829 Client:extension:c652:resolver:resolve:1:background-tasks V] shared file path: "/workspaces/.codespaces/shared/postCreateOutput.json"
+[2026-12-21 19:27:56.830 ResourceUsage I] Executed get-container-persisted-folder using gRPC
+[2026-12-21 19:27:56.830 ResourceUsage V] container folder path: "/workspaces/.codespaces/.persistedshare"
+[2026-12-21 19:27:56.830 ResourceUsage V] shared folder path: "/workspaces/.codespaces/shared/resource-usage.json"
+[2026-12-21 19:27:56.831 ResourceUsage I] Starting monitor
+[2026-12-21 19:27:56.831 ResourceUsage I] Checking if the codespace connection exists
+[2026-12-21 19:27:56.830 ResourceUsage V] shared file path: "/workspaces/.codespaces/shared/resource-usage.json"
+[2026-12-21 19:27:56.832 Performance I] Executed get-container-persisted-folder using gRPC
+[2026-12-21 19:27:56.831 ResourceUsage I] Running in web, starting monitor without disposable
+[2026-12-21 19:27:56.844 Performance I] Starting monitor
+[2026-12-21 19:27:56.844 Performance I] Checking if the codespace connection exists
+[2026-12-21 19:27:56.844 Performance I] Running in web, starting monitor without disposable
+[2026-12-21 19:28:26.860 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:28:56.863 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:29:26.869 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:29:28.123 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 19:29:28.133 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 19:29:28.133 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 19:29:56.871 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:30:26.879 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:30:28.322 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 19:30:28.331 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 19:30:28.331 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 19:30:56.883 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:31:26.885 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:31:29.168 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 19:31:29.177 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 19:31:29.177 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 19:31:56.895 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:32:26.896 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:32:35.692 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 19:32:35.698 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 19:32:35.699 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 19:32:56.902 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:33:26.902 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:33:56.909 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:34:02.512 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 19:34:02.520 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 19:34:02.520 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 19:34:26.909 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:34:56.915 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:35:03.432 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 19:35:03.440 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 19:35:03.440 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 19:35:26.922 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:35:56.925 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:36:15.114 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 19:36:15.121 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 19:36:15.121 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 19:36:26.929 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:36:56.933 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:37:15.339 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 19:37:15.349 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 19:37:15.349 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 19:37:26.937 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:37:56.940 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:38:26.946 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:38:56.948 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:39:03.793 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 19:39:03.799 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 19:39:03.799 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 19:39:26.950 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:39:56.951 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:40:26.957 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:40:34.713 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 19:40:34.721 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 19:40:34.721 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 19:40:56.962 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:41:26.969 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:41:47.413 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 19:41:47.420 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 19:41:47.420 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 19:41:56.976 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:42:26.981 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:42:56.986 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:43:09.217 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 19:43:09.225 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 19:43:09.225 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 19:43:26.995 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:43:56.995 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:44:12.873 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 19:44:12.882 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 19:44:12.882 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 19:44:26.997 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:44:57.001 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:45:27.001 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:45:57.005 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:46:08.982 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 19:46:08.992 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 19:46:08.992 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 19:46:27.010 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:46:57.014 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:47:27.014 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:47:57.013 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:48:27.014 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:48:57.015 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:49:08.990 Client:extension:c652:resolver I] Received event: CodespaceStopping
+[2026-12-21 19:49:08.990 Client:extension:c652:resolver I] Event payload: {"forced":false,"timeoutInMs":120000.0}
+[2026-12-21 19:49:08.993 Client:extension:c652:resolver:resolve:1:background-tasks I] notifying user about auto-stopping codespace.
+[2026-12-21 19:49:27.017 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:49:57.021 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:50:27.025 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:50:39.205 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 19:50:39.218 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 19:50:39.218 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 19:50:57.026 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:51:27.027 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:51:55.118 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 19:51:55.126 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 19:51:55.126 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 19:51:57.027 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:52:27.030 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:52:57.036 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:53:23.287 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 19:53:23.296 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 19:53:23.296 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 19:53:27.039 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:53:57.042 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:54:27.046 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:54:30.792 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 19:54:30.799 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 19:54:30.799 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 19:54:32.048 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:55:02.054 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:55:31.519 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 19:55:31.527 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 19:55:31.527 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 19:55:32.057 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:56:02.060 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:56:32.063 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:57:02.067 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:57:32.098 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:58:02.098 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:58:04.094 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 19:58:04.100 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 19:58:04.100 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 19:58:32.099 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:59:02.174 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:59:04.194 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 19:59:04.200 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 19:59:04.201 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 19:59:07.166 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 19:59:37.168 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:00:07.177 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:00:37.178 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:00:39.230 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:00:39.239 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:00:39.240 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:01:07.180 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:01:37.183 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:02:07.183 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:02:37.186 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:03:07.187 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:03:10.149 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:03:10.157 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:03:10.157 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:03:37.189 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:04:07.191 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:04:13.179 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:04:13.187 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:04:13.187 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:04:37.192 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:05:07.194 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:05:37.199 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:06:07.198 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:06:20.018 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:06:20.028 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:06:20.028 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:06:37.198 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:07:07.199 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:07:37.200 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:08:07.200 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:08:37.201 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:09:07.202 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:09:20.023 Client:extension:c652:resolver I] Received event: CodespaceStopping
+[2026-12-21 20:09:20.023 Client:extension:c652:resolver I] Event payload: {"forced":false,"timeoutInMs":120000.0}
+[2026-12-21 20:09:20.023 Client:extension:c652:resolver:resolve:1:background-tasks I] notifying user about auto-stopping codespace.
+[2026-12-21 20:09:31.756 Client:extension:c652:resolver:resolve:1:background-tasks I] user chose to continue working, update activity monitor.
+[2026-12-21 20:09:31.756 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:09:31.767 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:09:31.767 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:09:37.202 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:10:07.202 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:10:37.203 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:11:07.206 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:11:37.211 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:11:40.090 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:11:40.104 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:11:40.104 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:12:07.215 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:12:37.220 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:12:40.140 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:12:40.147 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:12:40.147 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:13:07.216 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:13:37.216 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:13:56.777 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:13:56.784 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:13:56.784 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:14:07.218 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:14:37.219 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:14:57.085 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:14:57.098 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:14:57.099 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:15:07.222 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:15:37.227 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:16:07.229 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:16:24.996 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:16:25.002 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:16:25.002 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:16:37.230 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:17:07.234 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:17:37.235 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:17:42.756 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:17:42.762 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:17:42.762 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:18:07.236 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:18:37.238 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:19:07.242 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:19:37.250 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:20:07.251 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:20:37.253 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:20:42.762 Client:extension:c652:resolver I] Event payload: {"forced":false,"timeoutInMs":120000.0}
+[2026-12-21 20:20:42.764 Client:extension:c652:resolver:resolve:1:background-tasks I] notifying user about auto-stopping codespace.
+[2026-12-21 20:20:42.762 Client:extension:c652:resolver I] Received event: CodespaceStopping
+[2026-12-21 20:20:49.125 Client:extension:c652:resolver:resolve:1:background-tasks I] user chose to continue working, update activity monitor.
+[2026-12-21 20:20:49.126 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:20:49.132 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:20:49.132 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:21:07.258 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:21:12.255 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:21:17.255 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:21:47.260 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:22:17.263 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:22:47.265 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:22:50.411 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:22:50.416 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:22:50.416 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:23:17.269 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:23:47.269 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:24:17.274 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:24:31.469 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:24:31.475 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:24:31.475 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:24:47.277 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:25:17.277 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:25:41.416 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:25:41.421 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:25:41.422 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:25:47.279 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:26:17.282 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:26:47.286 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:27:17.290 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:27:21.061 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:27:21.130 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:27:21.130 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:27:47.293 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:28:17.295 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:28:25.151 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:28:25.157 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:28:25.157 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:28:47.298 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:29:17.300 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:29:47.304 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:30:08.016 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:30:08.022 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:30:08.023 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:30:17.307 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:30:47.308 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:31:17.313 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:31:40.796 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:31:40.804 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:31:40.804 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:31:47.315 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:32:17.318 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:32:47.319 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:32:54.239 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:32:54.246 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:32:54.246 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:33:17.330 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:33:47.330 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:34:06.817 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:34:06.825 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:34:06.825 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:34:17.328 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:34:47.328 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:35:08.129 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:35:08.159 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:35:08.161 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:35:17.329 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:35:47.330 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:36:08.721 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:36:08.730 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:36:08.730 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:36:17.337 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:36:47.335 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:37:17.337 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:37:22.408 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:37:22.415 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:37:22.416 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:37:47.337 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:38:17.340 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:38:25.157 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:38:25.166 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:38:25.167 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:38:47.341 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:39:17.341 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:39:31.217 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:39:31.226 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:39:31.226 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:39:47.343 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:40:17.344 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:40:47.345 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:40:48.520 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:40:48.527 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:40:48.527 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:41:17.349 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:41:47.346 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:42:15.363 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:42:15.373 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:42:15.373 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:42:17.348 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:42:47.353 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:43:17.348 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:43:17.912 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:43:17.919 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:43:17.919 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:43:47.350 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:44:17.350 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:44:20.458 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:44:20.466 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:44:20.466 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:44:47.351 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:45:17.354 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:45:20.798 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:45:20.804 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:45:20.804 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:45:47.358 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:46:17.361 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:46:47.366 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:46:48.078 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:46:48.085 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:46:48.085 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:47:17.366 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:47:47.368 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:47:48.668 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:47:48.681 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:47:48.681 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:48:17.366 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:48:47.371 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:49:17.373 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:49:20.930 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:49:20.940 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:49:20.940 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:49:47.375 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:50:17.378 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:50:47.383 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:50:48.341 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:50:48.347 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:50:48.347 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:51:17.385 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:51:47.389 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:52:17.391 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:52:18.326 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:52:18.333 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:52:18.333 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:52:47.395 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:53:17.399 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:53:21.919 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:53:21.932 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:53:21.933 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:53:47.404 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:54:17.406 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:54:47.411 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:54:48.853 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:54:48.860 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:54:48.860 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:55:17.416 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:55:47.419 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:56:17.425 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:56:18.723 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:56:18.736 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:56:18.737 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:56:47.429 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:57:17.429 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:57:47.433 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:57:48.600 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:57:48.609 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:57:48.609 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:58:17.439 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:58:47.441 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:59:17.444 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 20:59:18.254 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 20:59:18.260 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 20:59:18.260 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 20:59:47.445 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 21:00:17.446 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 21:00:47.445 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 21:00:48.219 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 21:00:48.229 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 21:00:48.229 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 21:01:17.450 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 21:01:47.450 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 21:01:48.227 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 21:01:48.238 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 21:01:48.238 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 21:02:17.453 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 21:02:47.457 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 21:03:14.740 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 21:03:14.750 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 21:03:14.750 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 21:03:17.463 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 21:03:47.468 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 21:04:17.473 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 21:04:18.182 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 21:04:18.188 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 21:04:18.188 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 21:04:47.476 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 21:05:17.479 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 21:05:18.682 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 21:05:18.695 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 21:05:18.696 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 21:05:47.481 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 21:06:17.485 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 21:06:47.487 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 21:06:48.140 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 21:06:48.147 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 21:06:48.148 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 21:07:17.491 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 21:07:47.500 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 21:07:51.100 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 21:07:51.106 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 21:07:51.106 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 21:08:17.500 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 21:08:47.504 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 21:08:53.465 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 21:08:53.473 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 21:08:53.474 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 21:09:17.508 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 21:09:47.519 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 21:10:17.530 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 21:10:20.991 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 21:10:20.996 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 21:10:20.996 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 21:10:47.529 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 21:11:17.532 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 21:11:21.200 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 21:11:21.205 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 21:11:21.205 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[2026-12-21 21:11:47.538 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 21:12:17.539 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 21:12:47.543 Performance I] Executed get-performance-data using gRPC
+[2026-12-21 21:12:49.223 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[2026-12-21 21:12:49.235 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[2026-12-21 21:12:49.235 Client:extension:c652:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
